@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Figtree:ital,wght@0,300..900;1,300..900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kumbh+Sans:wght@100..900&family=League+Spartan:wght@100..900&family=Lexend+Deca:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Overpass:ital,wght@0,100..900;1,100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&family=Young+Serif&display=swap');
+:root{
+    /* colors Primary */
+    --Very-Dark-Magenta: hsl(300, 43%, 22%);
+    --Soft-Pink: hsl(333, 80%, 67%);
+    /* Colors Neutral */
+    --Dark-Grayish-Magenta: hsl(303, 10%, 53%);
+    --Light-Grayish-Magenta: hsl(300, 24%, 96%);
+    --White: hsl(0, 0%, 100%);
+    /* font-weight */
+    --weight-400: 400;
+    --weight-500: 500;
+    --weight-700: 700;
+}
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: 'League Spartan';
+}
+body{
+    width: 100%;
+    height: auto;
+}
+/* gird box */
+.container{
+    width: 100%;
+    min-height: 100vh;
+    display: grid;
+    grid-template: repeat(3,auto)/1fr;
+    padding: 3em 1em;
+}
+.products-hero{
+    grid-area: 1/1/2/2; /*row 1 column 1 */ 
+}
+.rating-container{
+    grid-area: 2/1/3/2; /*row 2 column 1 */
+}
+.testimonial-cards{
+    grid-area: 3/1/4/2; /*row 3 column 1 */
+}
+/* section's */
+.products-hero{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2em;
+}
+.rating-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    gap: 1em;
+}
+.testimonial-cards{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 2em;
+    padding: 3em 0;
+}
+/* hero section */
+.title,.description{
+    text-align: center;
+    padding: 0 1em;
+}
+.title{
+    font-size: 2em;
+    font-weight: var(--weight-700);
+    color: var(--Very-Dark-Magenta);
+}
+.description{
+    font-weight: var(--weight-400);
+    color: var(--Dark-Grayish-Magenta);
+}
+/* ration section */
+.rating-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 1em;
+    padding: 0 1em;
+}
+.star-container{
+    width: 100%;
+    height: 4em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1em;
+    background-color: var(--Light-Grayish-Magenta);
+    border-radius: 10px;
+}
+.star-container p{
+    color: var(--Very-Dark-Magenta);
+    font-weight: var(--weight-700);
+}
+/* cards section */
+.testimonial-cards{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1em;
+    margin: 0.4em 0;
+}
+.card{
+    background-color: var(--Very-Dark-Magenta);
+    border-radius: 12px;
+    width: 20em;
+}
+.user{
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    padding: 1em;
+}
+.commet{
+    padding: 1em;
+}
+.image{
+    width: 2em;
+    height: 2em;
+    border-radius: 50%;
+}
+.image img{
+    width: inherit;
+    height: inherit;
+    border-radius: inherit;
+}
+.name{
+    display: flex;
+    flex-direction: column;
+    gap: 0.2em;
+}
+.author{
+    color: var(--White);
+    font-weight: var(--weight-700);
+}
+.text{
+    color: var(--Soft-Pink);
+    font-weight: var(--weight-400);
+}
+.commet p{
+    color: var(--White);
+    font-weight: var(--weight-400);
+}
+/* effects */
+
+@media screen and (min-width:50.5em) {
+    .container{
+        grid-template: repeat(2,1fr)/repeat(2,50%);
+        padding: 4em 5em;
+
+    }
+    .products-hero{
+        grid-area: 1/1/2/2; /*row 1 column 1 */
+        align-items: flex-start;
+        padding: 2em;
+    }
+    .rating-container{
+        grid-area: 1/2/2/3; /* row 1 column 2 */
+        align-items: flex-start;
+        padding: 1em 0;
+    }
+    .testimonial-cards{
+        grid-area: 2/1/3/3; /* row 2 column 2 */
+        flex-direction: row;
+        gap: 2;
+        padding: 1em 2em;
+    }
+    /* hero section */
+    .title,.description{
+    text-align: start;
+    padding: 0em 3em 0em 0em;
+    }
+    .title{
+        font-size: 2.3em;
+
+    }
+    .description{
+        font-size: 1em;
+        padding: 2em 0;
+    }
+    /* ration section */
+    .rating-container{
+        gap: 1em;
+    }
+    .star-container{
+        margin: 0 auto;
+        width: 80%;
+        flex-direction: row;
+        justify-content: space-evenly;
+    }
+    .star-container p{
+        font-size: 0.8em;
+    }
+    /* cards section */
+    .testimonial-cards{
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        gap: 1.6em;
+        padding: 0.8em;
+        margin: 0.1em 0;
+    }
+    /* move element's */
+    .first-star{
+        margin: 0 1em;
+    }
+    .last-star{
+        margin: 0 4em;
+    }
+    .Colton-card{
+        margin-bottom: 3em;
+    }
+    .anna-card{
+        margin-top: 3em;
+    }
+}
